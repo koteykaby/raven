@@ -1,0 +1,11 @@
+{
+    "OnlineConfigService": {
+        "SandboxUrl": "127.0.0.1:23001"
+    },
+    "Auth": {
+        "Port": 23001
+    },
+    "Secure": {
+        "Port": 23002
+    }
+}
