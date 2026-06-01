@@ -2,7 +2,7 @@
 
 #include "stream.hpp"
 
-Quazal::Protocol::RMC::Request::Request(std::vector<uint8_t> &data)
+Quazal::Protocol::RMC::Request::Request(std::vector<uint8_t> data)
 {
     Stream stream(data);
 

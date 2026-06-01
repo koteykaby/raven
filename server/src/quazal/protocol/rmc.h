@@ -13,7 +13,7 @@ namespace Quazal::Protocol::RMC
         uint32_t m_methodId;
         std::vector<uint8_t> m_payload;
 
-        Request(std::vector<uint8_t>& data);
+        Request(std::vector<uint8_t> data);
         ~Request();
     };
 }
