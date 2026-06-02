@@ -1,0 +1,4 @@
+- Implement "shared" RMC services (appears in all games, such as TicketGranting, SecureConnection, etc.)
+- Move to static lib to make it reusable in other projects
+- Make more reliable (re-send packets)
+- Improve logging (make a trait to attach other logger)
